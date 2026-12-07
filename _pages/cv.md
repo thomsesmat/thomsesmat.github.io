@@ -30,7 +30,7 @@ Work experiences
 * December 2026 – Now: PhD Student (CIFRE)
   * Deezer Research and ADASP group (IP Paris, LTCI lab), Paris, France
   * Thesis: Understanding of Music Generative Models
-  * Supervisors: [Geoffroy Peeters](https://www.linkedin.com/in/geoffroypeeters/) (ADASP), [Gabriel Meseguer-Brocal](https://www.linkedin.com/in/gabriel-meseguer-brocal-1032a42b/) (Deezer Research)
+  * Supervisors: [Geoffroy Peeters](https://www.linkedin.com/in/geoffroypeeters/), [Gabriel Meseguer-Brocal](https://www.linkedin.com/in/gabriel-meseguer-brocal-1032a42b/)
   * Member of the [MAAP collective](https://maap-lab.github.io/)
 
 

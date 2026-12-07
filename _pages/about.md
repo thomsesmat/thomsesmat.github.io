@@ -10,7 +10,7 @@ redirect_from:
 
 Hi! :)
 
-I'm a PhD student at [Deezer Research](https://research.deezer.com) and the ADASP group (IP Paris, LTCI lab), supervised by [Geoffroy Peeters](https://www.linkedin.com/in/geoffroypeeters/) (ADASP) and [Gabriel Meseguer-Brocal](https://www.linkedin.com/in/gabriel-meseguer-brocal-1032a42b/) (Deezer Research). My work focuses on the understanding of music generative models, especially working toward making these crazy things safe and respectful for Arts and Artists. I'm also a member of the [MAAP collective](https://maap-lab.github.io/). For now, my (AI-oriented) topics of interest are:
+I'm a PhD student at [Deezer Research](https://research.deezer.com) and the ADASP group (IP Paris, LTCI lab), supervised by [Geoffroy Peeters](https://www.linkedin.com/in/geoffroypeeters/) and [Gabriel Meseguer-Brocal](https://www.linkedin.com/in/gabriel-meseguer-brocal-1032a42b/). My work focuses on the understanding of music generative models, especially working toward making these crazy things safe and respectful for Arts and Artists. I'm also a member of the [MAAP collective](https://maap-lab.github.io/). For now, my (AI-oriented) topics of interest are:
 - Memorization in generative models
 - AI / deepfake detection
 
