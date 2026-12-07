@@ -1,6 +1,6 @@
 Hi! :)
 
-I'm a Research Scientist at [Deezer Research](https://research.deezer.com), working on the general understanding of generative models, especially working toward making these crazy things safe and respectful for Arts and Artists. My (AI-oriented) topics of interest are:
+I'm a PhD student at [Deezer Research](https://research.deezer.com), working on the understanding of music generative models, especially working toward making these crazy things safe and respectful for Arts and Artists. My PhD thesis is titled *Understanding of Music Generative Models*. My (AI-oriented) topics of interest are:
 - Memorization in generative models
 - Unlearning
 - AI / deepfake detection

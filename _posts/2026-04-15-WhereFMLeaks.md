@@ -39,7 +39,7 @@ Well, congratulations: if you were an extra-dimensional point, you just trained 
 
 ![The interpolation path](/images/posts/2026-04-15-WhereFMLeaks/flow_matching_explain.png)
 
-I actually did a [whole blog post](https://thomlapom.github.io/posts/2025/11/UntangFBGM/) on RF / FM and the diffusion based generative paradigme, so make sure to check it if you need a reminder. ;)
+I actually did a [whole blog post](https://thomsesmat.github.io/posts/2025/11/UntangFBGM/) on RF / FM and the diffusion based generative paradigme, so make sure to check it if you need a reminder. ;)
 
 ## Where did we look for information?
 

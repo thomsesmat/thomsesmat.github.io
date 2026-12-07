@@ -27,7 +27,14 @@ Education
 
 Work experiences
 ======
-* June 2026 – Now: Research Scientist
+* December 2026 – Now: PhD Student (CIFRE)
+  * Deezer Research and ADASP group (IP Paris, LTCI lab), Paris, France
+  * Thesis: Understanding of Music Generative Models
+  * Supervisors: [Geoffroy Peeters](https://www.linkedin.com/in/geoffroypeeters/) (ADASP), [Gabriel Meseguer-Brocal](https://www.linkedin.com/in/gabriel-meseguer-brocal-1032a42b/) (Deezer Research)
+  * Member of the [MAAP collective](https://maap-lab.github.io/)
+
+
+* June – November 2026: Research Scientist
   * Deezer Research
   * Paris, France
 
@@ -51,6 +58,12 @@ Work experiences
   * Supervisor: J.-L. Farges
 
 
+Academic service
+======
+
+* Reviewer, ICASSP 2027
+
+
 Volunteer experiences
 ======
 
@@ -69,17 +82,6 @@ Volunteer experiences
   * Duties included: Accounting and financial management, creation and delivery of treasury training courses
 
 
-Side Projects
-=====
-
-* Pyzyconfig [In progress] — Python Framework
-  * Easy-to-use configuration saver for experiments in Python. Useful for small projects that do not require a complex Hydra pipeline.
-
-
-* EasyStart
-  * Small pipelines that automate commonly used work configurations with a single keystroke (VPN detection required, SSH mounting, opening specific applications, etc.)
-
-
 Skills & certification
 ======
 * Programming Languages & tools
@@ -92,9 +94,11 @@ Skills & certification
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+* **Thomas Sesmat\***, Gabriel Meseguer-Brocal, Geoffroy Peeters. "Where Flow Matching Leaks: Characterising Membership Signals Along the Interpolation Path." *ICML 2026*
+* Junyoung Koh, Jungwoo Kim, **Thomas Sesmat**, Zeynel Tok, Carl S. Kim. "VESPA: Voice-flexible Ensemble Separation via Pitch-informed Analysis." *AAAI 2027* (accepted 01/12/2026)
+* **T. Sesmat**, J.-L. Farges, F. Perotto, G. Picard. "Neuro-fuzzy networks for inference transparency." *HyCHA'24*
+
+\* Principal author
 
 Award
 ======
